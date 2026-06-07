@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Tangerine:wght@400;700&display=swap');
+
+:root {
+  --color-primary: #80aba3;
+  /* Burgundy */
+  --color-primary-light: #68a28e;
+  /* Dusty Rose */
+  --color-accent: #b4f6e4;
+  /* Blush Pink */
+
+  --color-olive: var(--color-primary);
+  --color-olive-light: var(--color-primary-light);
+  --color-white: #ffffff;
+  --color-off-white: #FAF5F5;
+  /* Warm Cream */
+  --color-text: #333333;
+  --color-gold: #c5a059;
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Montserrat', sans-serif;
+  --font-dsc: 'Lora', serif;
+  --font-tangerine: 'Great Vibes', cursive;
+
+  /* Legacy/alternative font support */
+  --font-great-vibes: 'Great Vibes', cursive;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-cinzel: 'Cinzel', serif;
+  --font-bodoni: 'Bodoni Moda', serif;
+  --font-lora: 'Lora', serif;
+  --font-baskerville: 'Libre Baskerville', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-raleway: 'Raleway', sans-serif;
+  --font-prata: 'Prata', serif;
+  --font-forum: 'Forum', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-white);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-olive);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.2rem;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  height: 2px;
+  background-color: var(--color-gold);
+}
+
+p {
+  margin-bottom: 1rem;
+  font-family: var(--font-dsc);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section {
+  padding: 4rem 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: var(--color-olive);
+  color: var(--color-white);
+  border: 2px solid var(--color-olive);
+  font-family: var(--font-dsc);
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.btn:hover {
+  background-color: var(--color-white);
+  color: var(--color-olive);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-olive);
+  border: 2px solid var(--color-olive);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-olive);
+  color: var(--color-white);
+}
+
+.text-center {
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.reveal-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
