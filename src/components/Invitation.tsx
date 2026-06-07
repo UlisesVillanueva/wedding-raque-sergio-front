@@ -2,8 +2,6 @@ import { useState, useEffect } from 'react';
 import Hero from './Hero';
 import Countdown from './Countdown';
 import EventSection from './EventSection';
-import Gifts from './Gifts';
-import DressCode from './DressCode';
 import RSVP from './RSVP';
 // import NoChildren from './NoChildren';
 import FloralBackground from './FloralBackground';
@@ -17,7 +15,6 @@ import { doc, getDoc } from 'firebase/firestore';
 import { Guest } from '../types';
 // import Timeline from './Timeline';
 import letrasImg from '../assets/letras.png';
-import timelineImg from '../assets/timeline.svg';
 
 function Invitation() {
     const [isInvitationOpen, setIsInvitationOpen] = useState(false);
